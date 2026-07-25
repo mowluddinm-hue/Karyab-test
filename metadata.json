@@ -1,0 +1,6 @@
+{
+  "name": "Karyab AI - Architecture & Recruitment Platform",
+  "description": "Enterprise AI-Powered Global Recruitment Ecosystem Architecture and SaaS Platform for Job Seekers, Employers, and AI Matching Engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

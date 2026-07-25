@@ -1,0 +1,101 @@
+import { JobVacancy, CandidateProfile } from "../types";
+
+export const MOCK_JOBS: JobVacancy[] = [
+  {
+    id: "job-101",
+    title: "Senior AI & Machine Learning Engineer",
+    companyName: "Karyab AI Technologies",
+    location: "Kabul, Afghanistan (Hybrid)",
+    isRemote: true,
+    jobType: "Full-Time",
+    salaryRange: "$2,800 - $4,200 / month",
+    category: "Artificial Intelligence",
+    skillsRequired: ["Python", "Gemini API", "PyTorch", "TypeScript", "Vector Databases"],
+    experienceLevel: "Senior",
+    description: "Lead the development of next-generation candidate matching and resume parsing AI engines for Karyab AI's global recruitment platform.",
+    postedDate: "2026-07-20",
+    applicantsCount: 42,
+    featuredAiScore: 96
+  },
+  {
+    id: "job-102",
+    title: "Cloud Infrastructure & DevOps Architect",
+    companyName: "Ariana Telecom & Digital",
+    location: "Kabul, Afghanistan",
+    isRemote: false,
+    jobType: "Full-Time",
+    salaryRange: "$2,200 - $3,500 / month",
+    category: "Cloud Engineering",
+    skillsRequired: ["Kubernetes", "Docker", "AWS", "Terraform", "CI/CD", "PostgreSQL"],
+    experienceLevel: "Senior",
+    description: "Design fault-tolerant Kubernetes infrastructure, auto-scaling microservices, and regional edge deployment pipelines across Central & South Asia.",
+    postedDate: "2026-07-19",
+    applicantsCount: 28,
+    featuredAiScore: 91
+  },
+  {
+    id: "job-103",
+    title: "Lead Digital Health Project Manager",
+    companyName: "Global NGO Health Initiative",
+    location: "Herat, Afghanistan",
+    isRemote: true,
+    jobType: "NGO Project",
+    salaryRange: "$1,800 - $2,600 / month",
+    category: "NGO & Public Health",
+    skillsRequired: ["Project Management", "Dari/Pashto Fluency", "Monitoring & Evaluation", "Budgeting"],
+    experienceLevel: "Mid",
+    description: "Coordinate community health technology deployments and report key progress metrics to international donor organizations.",
+    postedDate: "2026-07-18",
+    applicantsCount: 65,
+    featuredAiScore: 88
+  },
+  {
+    id: "job-104",
+    title: "Full Stack React & Node.js Developer",
+    companyName: "Balkh Software House",
+    location: "Mazar-i-Sharif, Afghanistan",
+    isRemote: true,
+    jobType: "Contract",
+    salaryRange: "$1,500 - $2,400 / month",
+    category: "Software Engineering",
+    skillsRequired: ["React", "Node.js", "TypeScript", "Tailwind CSS", "REST APIs"],
+    experienceLevel: "Mid",
+    description: "Build clean, localized web interfaces for international e-commerce and recruitment client projects.",
+    postedDate: "2026-07-17",
+    applicantsCount: 51,
+    featuredAiScore: 89
+  },
+  {
+    id: "job-105",
+    title: "Cybersecurity & Data Privacy Specialist",
+    companyName: "Afghan International Financial Corp",
+    location: "Kabul, Afghanistan",
+    isRemote: false,
+    jobType: "Full-Time",
+    salaryRange: "$2,500 - $3,800 / month",
+    category: "Cybersecurity",
+    skillsRequired: ["ISO 27001", "OWASP Top 10", "Penetration Testing", "OAuth2 / JWT", "SIEM"],
+    experienceLevel: "Senior",
+    description: "Ensure enterprise security compliance, data encryption standard enforcement, and vulnerability assessments for high-volume financial transactions.",
+    postedDate: "2026-07-16",
+    applicantsCount: 19,
+    featuredAiScore: 94
+  }
+];
+
+export const MOCK_CANDIDATE: CandidateProfile = {
+  id: "cand-701",
+  fullName: "Ahmad Rahimi",
+  email: "ahmad.rahimi@karyab.ai",
+  phone: "+93 79 912 3456",
+  headline: "Senior Software Architect & Full Stack Developer",
+  location: "Kabul, Afghanistan",
+  bio: "Passionate software engineer with 6+ years of experience building scalable web applications, microservices, and AI integrations. Dedicated to empowering local tech talent and building world-class platforms.",
+  skills: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Docker", "System Architecture", "Tailwind CSS"],
+  experienceYears: 6,
+  education: "B.S. Computer Science, Kabul University",
+  languages: ["Dari (Native)", "Pashto (Native)", "English (Fluent)"],
+  resumeText: "Experienced Senior Engineer proficient in React, Node.js, and cloud deployments. Led backend migration to microservices architecture, reducing latency by 40%...",
+  applicationsSubmitted: 4,
+  aiMatchScoreAvg: 92
+};

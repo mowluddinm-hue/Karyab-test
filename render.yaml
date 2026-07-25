@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: karyab-ai-backend
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGIN
+        value: https://karyab-ai-lake.vercel.app
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  /* Karyab AI brand palette: deep navy (trust) + warm amber/gold (Afghan warmth) */
+  --color-brand-950: #030b1a;
+  --color-brand-900: #071426;
+  --color-brand-800: #0d2038;
+  --color-brand-700: #133154;
+  --color-brand-600: #1a4270;
+  --color-brand-500: #2559a0;
+  --color-brand-400: #4a7fc9;
+  --color-gold-600: #b8842a;
+  --color-gold-500: #d9a441;
+  --color-gold-400: #eec164;
+  --color-gold-300: #f5d68f;
+}
+
+@layer base {
+  [dir="rtl"] {
+    text-align: right;
+    direction: rtl;
+  }
+
+  /* Persian & Pashto Font Family Stack */
+  html[lang="fa"],
+  html[lang="ps"],
+  [dir="rtl"] {
+    font-family: 'Vazirmatn', 'Tahoma', 'Segoe UI', 'Arial', system-ui, sans-serif;
+  }
+}
+
+/* RTL icon and button arrow orientation adjustments */
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .group-hover\:translate-x-1:hover {
+  transform: translateX(-0.25rem) !important;
+}
+
+/* Smooth fadeIn animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+/* Staggered rise-in for hero/section content */
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-riseIn {
+  animation: riseIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Slow ambient drift for background gradient blobs */
+@keyframes driftSlow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(20px, -30px) scale(1.08); }
+}
+
+.animate-driftSlow {
+  animation: driftSlow 14s ease-in-out infinite;
+}
+
+@keyframes driftSlowReverse {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-25px, 25px) scale(1.05); }
+}
+
+.animate-driftSlowReverse {
+  animation: driftSlowReverse 16s ease-in-out infinite;
+}
+
+/* Subtle grid texture for premium "enterprise" feel */
+.bg-grid-faint {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Glass panel utility */
+.glass-panel {
+  background: rgba(13, 32, 56, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
